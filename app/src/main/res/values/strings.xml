@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Calculate</string>
+    <string name="title">Calculatrice</string>
+
+    <string name="valueTV">0</string>
+
+    <string name="function_cos">COS</string>
+    <string name="function_sin">SIN</string>
+    <string name="function_sqrt">√</string>
+    <string name="function_square">x²</string>
+
+
+    <string name="AC">AC</string>
+    <string name="C">C</string>
+    <string name="ArcD">(</string>
+    <string name="ArcG">)</string>
+
+    <string name="Btn7">7</string>
+    <string name="Btn8">8</string>
+    <string name="Btn9">9</string>
+    <string name="Devise">÷</string>
+
+    <string name="Btn4">4</string>
+    <string name="Btn5">5</string>
+    <string name="Btn6">6</string>
+    <string name="multiply">×</string>
+
+    <string name="Btn1">1</string>
+    <string name="Btn2">2</string>
+    <string name="Btn3">3</string>
+    <string name="minus">-</string>
+
+    <string name="BtnPOINT">.</string>
+    <string name="Btn0">0</string>
+    <string name="BtnEqual">=</string>
+    <string name="plus">+</string>
+
+</resources>

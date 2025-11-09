@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs de base -->
+
+    <color name="blue_500">#2196F3</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="app_background">#141313</color>
+
+    <color name="header_background">#1E1E1E</color>
+    <color name="header_text">#FFFFFF</color>
+    <color name="header_accent">#4FC3F7</color>
+
+    <color name="display_background">#1A1A1A</color>
+    <color name="display_text_primary">#FFFFFF</color>
+    <color name="display_text_secondary">#B0BEC5</color>
+    <color name="display_border">#2196F3</color>
+
+    <!-- 🔢 Boutons -->
+    <color name="button_number_bg">#F4F4F4</color>        <!-- Bleu-gris doux -->
+    <color name="button_operator_bg">#0288D1</color>      <!-- Bleu dynamique -->
+    <color name="button_function_bg">#37474F</color>      <!-- Gris foncé pour AC, C -->
+    <color name="button_special_bg">#00BCD4</color>       <!-- Cyan clair pour accents -->
+    <color name="button_equal_bg">#4CAF50</color>         <!-- Vert vif pour "=" -->
+    <color name="button_text">#FFFFFF</color>             <!-- Blanc lisible -->
+    <color name="button_ripple">#33FFFFFF</color>         <!-- Effet clic léger -->
+
+    <color name="button_border">#2E2E2E</color>
+</resources>
